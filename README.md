@@ -4,7 +4,23 @@
 
 Drop-in [Agent Skills](https://agentskills.io) for **Claude Code**, **Cursor**, **Codex**, and **Antigravity**. They encode concrete, pixel-exact rules for spacing, radius math, typography hierarchy, AI chat interfaces, and pre-ship UI audits — working out of the box in any React, Tailwind, or CSS codebase.
 
-No MCP server, no token library lock-in, no runtime dependencies.
+Zero token library lock-in. Zero runtime dependencies. Pure Markdown skills.
+
+## Quick Install
+
+Install all 3 skills in one command with the `skills` CLI (auto-detects Claude Code, Cursor, Codex, and Antigravity):
+
+```bash
+npx skills add CarGod/ai-ui-design-skills
+```
+
+Or install an individual skill:
+
+```bash
+npx skills add CarGod/ai-ui-design-skills --skill anti-ai-slop-ui
+npx skills add CarGod/ai-ui-design-skills --skill ai-chat-ui-patterns
+npx skills add CarGod/ai-ui-design-skills --skill ui-polish-audit
+```
 
 ---
 
@@ -22,6 +38,8 @@ No MCP server, no token library lock-in, no runtime dependencies.
 ![Approval step before and after](assets/before-after-approval-step.png)
 [Try the live interactive demo →](https://layq.dev/en/spec/principles/approval-step/?utm_source=github&utm_medium=readme&utm_campaign=ai-ui-design-skills)
 
+> **Want to see the code diff?** Compare [`examples/billing-card-before.tsx`](examples/billing-card-before.tsx) vs [`examples/billing-card-after.tsx`](examples/billing-card-after.tsx) ([full breakdown](examples/README.md)) to see 6 rules applied to a real React + Tailwind component.
+
 ---
 
 ## Included Skills
@@ -34,9 +52,9 @@ No MCP server, no token library lock-in, no runtime dependencies.
 
 ---
 
-## Install
+## Manual Install (Without `npx`)
 
-Clone this repo and copy the `skills/*` folders into your project's or home directory's skills folder:
+If you prefer copying the skill folders manually into your project or home directory:
 
 ```bash
 git clone https://github.com/CarGod/ai-ui-design-skills.git /tmp/ai-ui-design-skills
