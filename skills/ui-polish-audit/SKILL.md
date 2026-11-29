@@ -73,4 +73,4 @@ Report findings using this exact structure. Omit empty severity buckets only if 
 
 ---
 
-*Browse all 71 interactive Before/After rules & 209 React components at [LayQ](https://layq.dev/?utm_source=github&utm_medium=skill&utm_campaign=ai-ui-design-skills).*
+*Browse all 71 interactive Before/After rules & 210 React components at [LayQ](https://layq.dev/?utm_source=github&utm_medium=skill&utm_campaign=ai-ui-design-skills).*

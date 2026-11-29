@@ -84,7 +84,7 @@ This repository open-sources 29 core rules as standalone text skills under MIT. 
 | Capability | `ai-ui-design-skills` (This Repo) | LayQ (`layq.dev`) |
 | :--- | :--- | :--- |
 | **Design Rules** | 29 text rules across 3 Skills | **71 interactive Before/After design rules** with live playable demos |
-| **React Components** | — | **209 React UI components** (94 Free / 115 Pro) |
+| **React Components** | — | **210 React UI components** (95 Free / 115 Pro) |
 | **Full-Page Blocks** | — | **58 full-page blocks** (35 Free / 23 Pro) |
 | **Colour Systems** | — | **18 light & dark colour systems** (3 Free) |
 | **Motion Personalities** | — | **9 motion personalities** (2 Free) |

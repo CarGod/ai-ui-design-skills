@@ -92,4 +92,4 @@ Apply these 14 concrete rules whenever you write or review React, HTML, Tailwind
 
 ---
 
-*Want interactive Before/After demos for all 71 design rules + 209 React components? Explore [LayQ](https://layq.dev/?utm_source=github&utm_medium=skill&utm_campaign=ai-ui-design-skills).*
+*Want interactive Before/After demos for all 71 design rules + 210 React components? Explore [LayQ](https://layq.dev/?utm_source=github&utm_medium=skill&utm_campaign=ai-ui-design-skills).*
