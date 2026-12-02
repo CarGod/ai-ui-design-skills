@@ -27,11 +27,13 @@ npx skills add CarGod/ai-ui-design-skills --skill ui-polish-audit
 ## What It Fixes (Before / After)
 
 ### 1. No Cards Inside Cards (`anti-ai-slop-ui`)
-![No nested cards before and after](assets/before-after-no-nested-cards.png)
+<img src="assets/no-nested-cards-demo.gif" width="520" alt="Animated before and after demo of avoiding nested bordered cards" />
+
 [Try the live interactive demo →](https://layq.dev/en/spec/principles/no-nested-cards/?utm_source=github&utm_medium=readme&utm_campaign=ai-ui-design-skills)
 
 ### 2. Concentric Corners (`anti-ai-slop-ui`)
-![Concentric radius before and after](assets/before-after-concentric-radius.png)
+<img src="assets/concentric-radius-demo.gif" width="520" alt="Animated before and after demo of concentric border-radius math" />
+
 [Try the live interactive demo →](https://layq.dev/en/spec/principles/concentric-radius/?utm_source=github&utm_medium=readme&utm_campaign=ai-ui-design-skills)
 
 ### 3. Approval Card for AI Actions (`ai-chat-ui-patterns`)
@@ -84,7 +86,7 @@ This repository open-sources 29 core rules as standalone text skills under MIT. 
 | Capability | `ai-ui-design-skills` (This Repo) | LayQ (`layq.dev`) |
 | :--- | :--- | :--- |
 | **Design Rules** | 29 text rules across 3 Skills | **71 interactive Before/After design rules** with live playable demos |
-| **React Components** | — | **219 React UI components** (98 Free / 121 Pro) |
+| **React Components** | — | **220 React UI components** (99 Free / 121 Pro) |
 | **Full-Page Blocks** | — | **58 full-page blocks** (35 Free / 23 Pro) |
 | **Colour Systems** | — | **18 light & dark colour systems** (3 Free) |
 | **Motion Personalities** | — | **9 motion personalities** (2 Free) |
